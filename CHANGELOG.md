@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Rootly connector. Aurora receives Rootly incidents through a signed webhook,
+  opens and investigates an incident for each one created, and resolves it when
+  it is resolved, closed, cancelled or deleted in Rootly. A mitigated incident stays
+  open. Private incidents never open in Aurora, and test, example, backfilled
+  and scheduled incidents are ignored. See
+  `website/docs/integrations/platform-alerts.md`.
+
 ### Changed
 - Activity → History, the audit log and the agent's audit tools name Aurora,
   not a person, for runs nobody asked for: alert investigations, scheduled
